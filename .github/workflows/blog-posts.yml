@@ -1,9 +1,7 @@
 name: Latest blog posts
 
 on:
-  schedule:
-    - cron: "0 6 * * *" # daily
-  workflow_dispatch:
+  workflow_dispatch: # run manually from the Actions tab
 
 permissions:
   contents: write
