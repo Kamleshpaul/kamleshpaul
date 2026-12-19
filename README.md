@@ -33,10 +33,11 @@ I build and ship web applications end to end: database schema, API layer, front 
 
 ### `>_` Latest articles
 
-<!-- BLOG-POST-LIST:START -->- [I Used AI with Penpot &lpar;Open Source&rpar; to Redesign My Blog, and It Doesn&#39;t Look AI-Generated](https://kamleshpaul.com/posts/i-used-ai-with-open-source-penpot-to-redesign-my-blog)
+<!-- BLOG-POST-LIST:START -->
+- [I Used AI with Penpot (Open Source) to Redesign My Blog, and It Doesn't Look AI-Generated](https://kamleshpaul.com/posts/i-used-ai-with-open-source-penpot-to-redesign-my-blog)
 - [Automated Docker Database Backups to Cloudflare R2](https://kamleshpaul.com/posts/automated-docker-database-backups-to-cloudflare-r2)
 - [One VPS, Multiple Docker Apps: Domains and SSL with Traefik](https://kamleshpaul.com/posts/one-vps-multiple-docker-apps-with-traefik-domains-and-ssl)
-- [How to Host Next.js on cPanel with Docker and .htaccess &lpar;Zero Downtime&rpar;](https://kamleshpaul.com/posts/how-to-host-nextjs-on-cpanel-with-docker-and-htaccess)
+- [How to Host Next.js on cPanel with Docker and .htaccess (Zero Downtime)](https://kamleshpaul.com/posts/how-to-host-nextjs-on-cpanel-with-docker-and-htaccess)
 - [Zero-Downtime Laravel Deploys on a VPS with Docker, Octane and FrankenPHP](https://kamleshpaul.com/posts/zero-downtime-laravel-deploys-vps-docker-octane-frankenphp)
 <!-- BLOG-POST-LIST:END -->
 
