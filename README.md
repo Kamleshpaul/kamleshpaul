@@ -1,140 +1,157 @@
-<h2 align="center">Hi there <img src="https://user-images.githubusercontent.com/39955420/147578264-bae0526c-028a-49d2-8af8-d08bb4edbd2a.gif" height="30" width="30"><br/> I'm a Full Stack Developer with 8+ years of experience.</h2>
-
-<br/>
-
- <img src="https://github-readme-streak-stats.herokuapp.com/?user=kamleshpaul&theme=github&ring=5595f0&hide_border=true&currStreakNum=5595f0&fire=5595f0&currStreakLabel=5595f0" alt="GitHub Streak" /> |  
- ------------- | 
-
-<h2>Connect with me</h2>
-
-- 🌐 Blog: [Kamlesh Paul](https://kamleshpaul.com/)
-- 📧 Email: [kamleshpaul414@gmail.com](mailto:kamleshpaul414@gmail.com)
-- 💼 LinkedIn: [in/kamleshpaul](http://linkedin.com/in/kamlesh-paul/)
-
-<a href="https://stackoverflow.com/users/10834466/kamlesh-paul?tab=profile">
-  <img src="https://stackoverflow.com/users/flair/10834466.png" width="208" height="58" alt="Stack Overflow profile for Kamlesh Paul">
+<a href="https://kamleshpaul.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img alt="Hi, I'm Kamlesh Paul. Lead software developer. I build web apps with Laravel and Next.js." src="./assets/hero-light.svg" width="100%">
+  </picture>
 </a>
 
----
-
-## Skills
-- 👨‍💻 **Languages**: Node.js, TypeScript, JavaScript, PHP, Python.
-- ⚙️ **Frameworks & Libraries**: Next.js, React, Express.js, Laravel.
-- 🎨 **Frontend**: Tailwind CSS, Bootstrap, Shadchan UI.
-- 💽 **Databases**: MySQL, SQL, MongoDB.
-- 🔌 **Integrations**: WebSocket, WebRTC, Stripe.
-- 🚢 **Tools**: Docker.
-- 🐧 **DevOps**: Linux Server Administration, Nginx, Caddy, AWS, Digital Ocean, DNS.
-
----
-
-![Views](https://komarev.com/ghpvc/?username=kamleshpaul)
+<p>
+  <a href="https://kamleshpaul.com/posts"><img alt="Browse 48 articles" src="https://img.shields.io/badge/Browse_48_articles-047857?style=for-the-badge&logo=bookstack&logoColor=white"></a>
+  <a href="https://kamleshpaul.com/about"><img alt="About me" src="https://img.shields.io/badge/About_me_→-FFFFFF?style=for-the-badge"></a>
+  &nbsp;&nbsp;Find me on&nbsp;
+  <a href="https://www.linkedin.com/in/kamlesh-paul"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-151916?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://x.com/Kamlesh_Paul26"><img alt="X" src="https://img.shields.io/badge/-X-151916?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://stackoverflow.com/users/10834466/kamlesh-paul"><img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack_Overflow-151916?style=flat-square&logo=stackoverflow&logoColor=white"></a>
+  <a href="mailto:kamleshpaul414@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-Email-151916?style=flat-square&logo=gmail&logoColor=white"></a>
+</p>
 
 ---
 
-## My Recent Projects
+### `>_` What I do
+
+I build and ship web applications end to end: database schema, API layer, front end, and the deployment pipeline that puts it on a server. Most of my work sits in **Laravel / PHP** and **Next.js / TypeScript**, with a lot of time on the unglamorous parts: queues, background jobs, CI pipelines, zero-downtime deploys, and self-hosting on plain VPS boxes.
+
+### `>_` Browse by topic
+
+| | Topic | |
+|:--|:--|--:|
+| 🟩 | **[Next.js & React](https://kamleshpaul.com/topics/nextjs)** · App Router, server actions, WebAuthn, BullMQ, SEO | 21 articles |
+| 🟩 | **[Laravel & PHP](https://kamleshpaul.com/topics/laravel)** · queues, Octane & FrankenPHP, passkeys, backups | 20 articles |
+| 🟩 | **[Servers & Docker](https://kamleshpaul.com/topics/server)** · VPS, Traefik, GitHub Actions, SSL, hardening | 4 articles |
+| 🟩 | **[Tools](https://kamleshpaul.com/topics/tools)** · editor setup, Git identities, open-source swaps | 2 articles |
+| 🟩 | **[AI](https://kamleshpaul.com/topics/ai)** · AI agents in real design and dev workflows | new |
+
+### `>_` Latest articles
+
+<!-- BLOG-POST-LIST:START -->
+- [I Used AI with Penpot (Open Source) to Redesign My Blog, and It Doesn't Look AI-Generated](https://kamleshpaul.com/posts/i-used-ai-with-open-source-penpot-to-redesign-my-blog)
+- [Automated Docker Database Backups to Cloudflare R2](https://kamleshpaul.com/posts/automated-docker-database-backups-to-cloudflare-r2)
+- [One VPS, Multiple Docker Apps: Domains and SSL with Traefik](https://kamleshpaul.com/posts/one-vps-multiple-docker-apps-with-traefik-domains-and-ssl)
+- [How to Host Next.js on cPanel with Docker and .htaccess (Zero Downtime)](https://kamleshpaul.com/posts/how-to-host-nextjs-on-cpanel-with-docker-and-htaccess)
+- [Zero-Downtime Laravel Deploys on a VPS with Docker, Octane and FrankenPHP](https://kamleshpaul.com/posts/zero-downtime-laravel-deploys-vps-docker-octane-frankenphp)
+<!-- BLOG-POST-LIST:END -->
+
+<sub>→ <a href="https://kamleshpaul.com/posts">All articles on kamleshpaul.com</a></sub>
+
+### `>_` Stack
+
+<p>
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-047857?style=flat-square&logo=laravel&logoColor=white">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-047857?style=flat-square&logo=php&logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-047857?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-047857?style=flat-square&logo=react&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-047857?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-047857?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-047857?style=flat-square&logo=python&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-047857?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="shadcn/ui" src="https://img.shields.io/badge/shadcn%2Fui-047857?style=flat-square&logo=shadcnui&logoColor=white">
+  <br>
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-151916?style=flat-square&logo=mysql&logoColor=white">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-151916?style=flat-square&logo=mongodb&logoColor=white">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-151916?style=flat-square&logo=redis&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-151916?style=flat-square&logo=docker&logoColor=white">
+  <img alt="Nginx" src="https://img.shields.io/badge/Nginx-151916?style=flat-square&logo=nginx&logoColor=white">
+  <img alt="Caddy" src="https://img.shields.io/badge/Caddy-151916?style=flat-square&logo=caddy&logoColor=white">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-151916?style=flat-square&logo=amazonwebservices&logoColor=white">
+  <img alt="DigitalOcean" src="https://img.shields.io/badge/DigitalOcean-151916?style=flat-square&logo=digitalocean&logoColor=white">
+  <img alt="WebSocket & WebRTC" src="https://img.shields.io/badge/WebSocket_·_WebRTC-151916?style=flat-square&logo=webrtc&logoColor=white">
+  <img alt="Stripe" src="https://img.shields.io/badge/Stripe-151916?style=flat-square&logo=stripe&logoColor=white">
+</p>
+
+### `>_` Selected work
 
 <details>
-  <summary><b>Vardforetag</b> (Click to expand/collapse)</summary>
-  ### Description
-  This project involves meeting management, allowing clients to create their availability on the calendar. Users can book meetings, and both parties receive notifications to join the meeting. The meeting can be either a video call or a voice call.
+<summary><b>Vardforetag</b> · meeting booking with video & voice calls · <code>solo</code></summary>
+<br>
 
-  ### Tools Used
-  - Laravel, React.js, WebSocket, WebRTC, Tailwind CSS, Laravel Forge.
+Clients publish their availability on a calendar, users book meetings, and both sides get notified to join a video or voice call.
 
-  ### Team Size
-  - 1
+**Built with** Laravel, React, WebSocket, WebRTC, Tailwind CSS, Laravel Forge
 
-  ### Screenshots
-  ![Screenshot 1](./Work/Vardforetag/screenshot1.png)
-  ![Screenshot 2](./Work/Vardforetag/screenshot2.png)
-  ![Screenshot 3](./Work/Vardforetag/screenshot3.png)
-  ![Screenshot 4](./Work/Vardforetag/screenshot4.png)
-  ![Screenshot 5](./Work/Vardforetag/screenshot5.png)
+![Vardforetag 1](./Work/Vardforetag/screenshot1.png)
+![Vardforetag 2](./Work/Vardforetag/screenshot2.png)
+![Vardforetag 3](./Work/Vardforetag/screenshot3.png)
+![Vardforetag 4](./Work/Vardforetag/screenshot4.png)
+![Vardforetag 5](./Work/Vardforetag/screenshot5.png)
 </details>
 
 <details>
-  <summary><b>Quiptgsm</b> (Click to expand/collapse)</summary>
-  ### Description
-  This project is an online dating course management system with real-time chat features between coaches and users. It also includes video courses.
+<summary><b>Quiptgsm</b> · coaching courses with real-time chat · <code>team of 6</code></summary>
+<br>
 
-  ### Tools Used
-  - Laravel, Next.js, WebSocket, Tailwind CSS, Laravel Forge, FFmpeg.
+An online dating-coaching course platform with video lessons and real-time chat between coaches and users.
 
-  ### Team Size
-  - 6
+**Built with** Laravel, Next.js, WebSocket, Tailwind CSS, Laravel Forge, FFmpeg
 
-  ### Screenshots
-  ![Screenshot 1](./Work/Quiptgsm/screenshot1.png)
-  ![Screenshot 2](./Work/Quiptgsm/screenshot2.png)
-  ![Screenshot 3](./Work/Quiptgsm/screenshot3.png)
-  ![Screenshot 4](./Work/Quiptgsm/screenshot4.png)
+![Quiptgsm 1](./Work/Quiptgsm/screenshot1.png)
+![Quiptgsm 2](./Work/Quiptgsm/screenshot2.png)
+![Quiptgsm 3](./Work/Quiptgsm/screenshot3.png)
+![Quiptgsm 4](./Work/Quiptgsm/screenshot4.png)
 </details>
 
 <details>
-  <summary><b>DCC</b> (Click to expand/collapse)</summary>
-  ### Description
-  This project is a drag-and-drop panel builder for Android devices.
+<summary><b>DCC</b> · drag-and-drop panel builder for Android devices · <code>team of 2</code></summary>
+<br>
 
-  ### Tools Used
-  - Laravel, Vue.js (2), WebSocket, Bootstrap CSS, AWS, MQTT.
+**Built with** Laravel, Vue 2, WebSocket, Bootstrap, AWS, MQTT
 
-  ### Team Size
-  - 2
-
-  ### Screenshots
-  ![Screenshot 1](./Work/DCC/screenshot1.png)
-  ![Screenshot 2](./Work/DCC/screenshot2.png)
-  ![Screenshot 3](./Work/DCC/screenshot3.png)
+![DCC 1](./Work/DCC/screenshot1.png)
+![DCC 2](./Work/DCC/screenshot2.png)
+![DCC 3](./Work/DCC/screenshot3.png)
 </details>
 
 <details>
-  <summary><b>CoveredPress</b> (Click to expand/collapse)</summary>
-  ### Description
-  CoveredPress is a report generator for media agencies. It collects client interests, performs background data collection and calculations, and generates reports.
+<summary><b>CoveredPress</b> · report generator for media agencies · <code>team of 3</code></summary>
+<br>
 
-  ### Tools Used
-  - Laravel, Bootstrap CSS, jQuery, AWS, various third-party APIs, Stripe.
+Collects client interests, runs background data collection and calculations, and generates reports.
 
-  ### Team Size
-  - 3
+**Built with** Laravel, Bootstrap, jQuery, AWS, third-party APIs, Stripe
 
-  ### Screenshots
-  ![Screenshot 1](./Work/CoveredPress/screenshot1.png)
-  ![Screenshot 2](./Work/CoveredPress/screenshot2.png)
-  ![Screenshot 3](./Work/CoveredPress/screenshot3.png)
-  ![Screenshot 4](./Work/CoveredPress/screenshot4.png)
-  ![Screenshot 5](./Work/CoveredPress/screenshot5.png)
-  ![Screenshot 6](./Work/CoveredPress/screenshot6.png)
+![CoveredPress 1](./Work/CoveredPress/screenshot1.png)
+![CoveredPress 2](./Work/CoveredPress/screenshot2.png)
+![CoveredPress 3](./Work/CoveredPress/screenshot3.png)
+![CoveredPress 4](./Work/CoveredPress/screenshot4.png)
+![CoveredPress 5](./Work/CoveredPress/screenshot5.png)
+![CoveredPress 6](./Work/CoveredPress/screenshot6.png)
 </details>
 
 <details>
-  <summary><b>EmailEditor</b> (Click to expand/collapse)</summary>
-  ### Description
-  EmailEditor is a simple email builder and sender using SMTP.
+<summary><b>EmailEditor</b> · email builder and SMTP sender · <code>solo</code></summary>
+<br>
 
-  ### Tools Used
-  - Laravel, React.js, Tailwind CSS.
+**Built with** Laravel, React, Tailwind CSS
 
-  ### Team Size
-  - 1
-
-  ### Screenshots
-  ![Screenshot 1](./Work/EmailEditor/screenshot1.png)
+![EmailEditor 1](./Work/EmailEditor/screenshot1.png)
 </details>
 
 <details>
-  <summary><b>Google Meet Clone</b> (Click to expand/collapse)</summary>
-  ### Description
-  Google Meet Clone is a project focused on group video calls, replicating the features of Google Meet.
+<summary><b>Group video calls</b> · a Google Meet-style meeting app · <code>solo</code></summary>
+<br>
 
-  ### Tools Used
-  - Laravel, React.js, Tailwind CSS, WebSocket, WebRTC.
+**Built with** Laravel, React, Tailwind CSS, WebSocket, WebRTC
 
-  ### Team Size
-  - 1
-
-  ### Screenshots
-  ![Screenshot 1](./Work/GoogleMeetClone/screenshot1.png)
-  ![Screenshot 2](./Work/GoogleMeetClone/screenshot2.png)
+![Group video calls 1](./Work/GoogleMeetClone/screenshot1.png)
+![Group video calls 2](./Work/GoogleMeetClone/screenshot2.png)
 </details>
+
+### `>_` Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kamleshpaul&background=101412&border=2A302C&ring=34D399&fire=34D399&currStreakNum=F3F6F2&sideNums=F3F6F2&currStreakLabel=34D399&sideLabels=9BA39D&dates=9BA39D&stroke=2A302C&hide_border=true">
+  <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=kamleshpaul&background=FCFCF9&border=D9DCD6&ring=047857&fire=047857&currStreakNum=151916&sideNums=151916&currStreakLabel=047857&sideLabels=6B716C&dates=6B716C&stroke=D9DCD6&hide_border=true">
+</picture>
+
+<a href="https://stackoverflow.com/users/10834466/kamlesh-paul"><img src="https://stackoverflow.com/users/flair/10834466.png" width="208" height="58" alt="Stack Overflow profile for Kamlesh Paul"></a>
+
+<sub>Every tutorial on the blog is written against code I actually ran. Found a mistake? Tell me and it gets fixed in place.</sub>
