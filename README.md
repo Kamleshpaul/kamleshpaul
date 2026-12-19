@@ -11,7 +11,7 @@
   &nbsp;&nbsp;Find me on&nbsp;
   <a href="https://www.linkedin.com/in/kamlesh-paul"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-151916?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="https://x.com/Kamlesh_Paul26"><img alt="X" src="https://img.shields.io/badge/-X-151916?style=flat-square&logo=x&logoColor=white"></a>
-  <a href="https://stackoverflow.com/users/10834466/kamlesh-paul"><img alt="Stack Overflow" src="https://img.shields.io/badge/-Stack_Overflow-151916?style=flat-square&logo=stackoverflow&logoColor=white"></a>
+  <a href="https://stackoverflow.com/users/10834466/kamlesh-paul"><img alt="Stack Overflow reputation" src="https://img.shields.io/stackexchange/stackoverflow/r/10834466?style=flat-square&label=Stack%20Overflow&logo=stackoverflow&logoColor=white&labelColor=151916&color=047857"></a>
   <a href="mailto:kamleshpaul414@gmail.com"><img alt="Email" src="https://img.shields.io/badge/-Email-151916?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
@@ -148,10 +148,8 @@ Collects client interests, runs background data collection and calculations, and
 ### `>_` Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=kamleshpaul&background=101412&border=2A302C&ring=34D399&fire=34D399&currStreakNum=F3F6F2&sideNums=F3F6F2&currStreakLabel=34D399&sideLabels=9BA39D&dates=9BA39D&stroke=2A302C&hide_border=true">
-  <img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=kamleshpaul&background=FCFCF9&border=D9DCD6&ring=047857&fire=047857&currStreakNum=151916&sideNums=151916&currStreakLabel=047857&sideLabels=6B716C&dates=6B716C&stroke=D9DCD6&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <img alt="GitHub contributions in the last 12 months" src="./assets/activity-light.svg" width="100%">
 </picture>
-
-<a href="https://stackoverflow.com/users/10834466/kamlesh-paul"><img src="https://stackoverflow.com/users/flair/10834466.png" width="208" height="58" alt="Stack Overflow profile for Kamlesh Paul"></a>
 
 <sub>Every tutorial on the blog is written against code I actually ran. Found a mistake? Tell me and it gets fixed in place.</sub>
