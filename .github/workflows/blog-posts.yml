@@ -17,5 +17,5 @@ jobs:
         with:
           feed_list: "https://kamleshpaul.com/feed.xml"
           max_post_count: 5
-          template: "- [$title]($url)$newline"
+          disable_html_encoding: true
           commit_message: "Update latest blog posts"
